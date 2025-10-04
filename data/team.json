@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Alex Carter",
+    "role": "Captain",
+    "bio": "Endurance rider and team captain. Loves long climbs.",
+    "image": "/placeholder.jpg",
+    "strava": "https://www.strava.com/athletes/1"
+  },
+  {
+    "id": "2",
+    "name": "Maya Lee",
+    "role": "Sprinter",
+    "bio": "Fast finisher, local criterium champ.",
+    "image": "/placeholder.jpg",
+    "strava": "https://www.strava.com/athletes/2"
+  }
+]

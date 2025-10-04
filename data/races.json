@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r1",
+    "title": "County Criterium",
+    "date": "2025-10-18",
+    "location": "Downtown",
+    "result": "2nd Team",
+    "details": "Short, fast laps."
+  },
+  {
+    "id": "r2",
+    "title": "Autumn Road Race",
+    "date": "2025-09-10",
+    "location": "Hillside",
+    "result": "1st - Alex Carter",
+    "details": "Tough climbs and rolling terrain."
+  }
+]
